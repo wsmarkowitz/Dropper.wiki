@@ -11,6 +11,6 @@ Lightning beats Steel and Water but loses to Normal
 
 Normal beats Lightning, but loses to Ice.
 
-![]([[https://github.com/wmarkowitz/Dropper/blob/master/img/Wikimeda/elementalchart.png]])
+![]([[https://github.com/wmarkowitz/Dropper/blob/master/Wikimeda/elementalchart.png]])
 
 It's balanced dammit!
