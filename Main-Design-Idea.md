@@ -16,3 +16,10 @@ Overall, the game is meant to be simple, fun, addicting and overall a good mobil
 Our goal is to have at least a UI, at least 20 levels and an awesome collection of balls and enemies. The project is simple, both graphically and gameplay wise, so we might want to actually polish it for later and maybe provide long-term support for the game. 
 
 Our goal is to have a playable polished first half of the game for Pax.
+
+**Development Methodology**:
+
+We want to start hands-on, making graphics/levels as we continue to design. Our idea is to let the design flow naturally from the process.
+
+Sam will handle programming and general implementation of ideas, as well as being a co-designers.
+Rumi will handle graphics, design and be a co-designer.
