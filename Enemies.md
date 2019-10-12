@@ -7,4 +7,7 @@ There are cubes for each of the Elemental types: Fire, Earth, Metal, Lightning, 
 
 **Elemental Enemies**
 
-Axe
+Axes - Metal enemies that move diagonally across lanes.
+
+Fire Bullets - Bullets that travel up the screen really fast but have only 1 HP.
+
