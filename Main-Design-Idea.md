@@ -21,5 +21,5 @@ Our goal is to have a playable polished first half of the game for Pax.
 
 We want to start hands-on, making graphics/levels as we continue to design. Our idea is to let the design flow naturally from the process.
 
-Sam will handle programming and general implementation of ideas, as well as being a co-designers.
+Sam will handle programming and general implementation of ideas, as well as being a co-designer.
 Rumi will handle graphics, design and be a co-designer.
