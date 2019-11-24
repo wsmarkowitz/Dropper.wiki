@@ -13,3 +13,6 @@ Fire Bullets - Bullets that travel up the screen really fast but have only 1 HP.
 
 We need to generate new ideas later.
 
+![He Watches](https://github.com/wmarkowitz/Dropper/blob/master/Wikimeda/firecube.png?raw=true)
+
+He Watches
