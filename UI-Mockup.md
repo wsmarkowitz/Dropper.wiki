@@ -1,0 +1,1 @@
+![](https://github.com/wmarkowitz/Dropper/blob/master/Wikimeda/ui%20idea.png?raw=true)
